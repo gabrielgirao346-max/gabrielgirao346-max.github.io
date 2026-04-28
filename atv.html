@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="id_formulario" name="formulario">
+
+        <fieldset>
+            <legend>
+                Calculadora - IMC
+            </legend>
+            
+            <label for="id_nome">Nome :
+                <br>
+                <input 
+                type="text"
+                id="id_nome"
+                name="nome"
+                placeholder="Digite seu nome."
+                minlength="1"
+                maxlength="19"
+                autofocus
+                required
+                >
+            </label>
+            <br>
+            <label for="id_altura">Altura :
+                <br>
+                <input 
+                type="text"
+                id="id_altura"
+                name="altura"
+                placeholder="Digite sua altura.Ex: 1,75"
+                minlength="1"
+                maxlength="4"
+                autofocus
+                required
+        >
+    </label>
+    <br>
+        <label for="id_peso">Peso :
+            <br> 
+            <input 
+            type="number"
+            id="id_peso"
+            name="peso"
+            placeholder="Digite seu peso.Ex: 56kg "
+            minlength="2"
+            maxlength="3"
+            autofocus
+            required
+        >
+    </label>
+    <br>
+    <label for="id_idade">Idade :
+        <br>
+        <input 
+        type="number"
+        id="id_idade"
+        name="idade"
+        placeholder="Digite sua idade."
+        minlength="1"
+        maxlength="3"
+        autofocus
+        required
+        >
+    </label>
+    
+    <div class="botoes">
+        <button type="reset">Limpar</button>
+        <button type="submit">Verificar</button>
+    </div>
+        </fieldset>
+    </form>
+    <div id="id_resultado"></div>
+    <div id="calculoImc"></div>
+    <script src="script.js"></script>
+</body>
+</html>

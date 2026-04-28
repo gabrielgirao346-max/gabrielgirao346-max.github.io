@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh ;
+    background: url(Sem\ título.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+button{
+    border-radius: 10px;
+    padding: 4px;
+    margin: 4px;
+    
+}
+fieldset{
+    border: 4px;
+    border-style: outset;
+    padding: 20px;
+    margin: 10px;
+    
+}
+#id_resultado{
+    color: white;
+}
